@@ -10,6 +10,12 @@
 
 ---
 
+## Parcours de démonstration
+
+Commencez par les [équipes](Controllers/EquipesController.cs) et les [matchs](Controllers/MatchsController.cs), puis comparez les résultats au [classement](Controllers/ClassementController.cs). Le [fil de publications](Controllers/PostsController.cs) illustre la partie communautaire.
+
+Le profil HTTP local écoute sur [localhost:5011](http://localhost:5011). Utilisez une base de développement dédiée pour les migrations et les comptes de démonstration.
+
 ## 🌟 Fonctionnalités Clés
 
 ### 🛡️ 1. Gestion de Ligue & Championnat
@@ -94,7 +100,7 @@ LeagueSphere/
 
 1. **Cloner le dépôt :**
    ```bash
-   git clone https://github.com/votre-nom/LeagueSphere.git
+   git clone https://github.com/hamzafourkane/LeagueSphere.git
    cd LeagueSphere
    ```
 
@@ -115,7 +121,7 @@ LeagueSphere/
    ```bash
    dotnet run
    ```
-   L'application sera accessible sur `https://localhost:7xxx` ou `http://localhost:5xxx`.
+   L'application sera accessible sur `https://localhost:7242` ou `http://localhost:5011`.
 
 ---
 
